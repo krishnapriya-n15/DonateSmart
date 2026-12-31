@@ -1,4 +1,5 @@
 import os
+import streamlit as st
 from dotenv import load_dotenv
 from openai import OpenAI
 from rag import retrieve_context
@@ -54,3 +55,4 @@ if __name__ == "__main__":
 
     print("\nAI Response:")
     print(answer)
+
